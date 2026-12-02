@@ -7,4 +7,9 @@ I'm really into game development & programming too!
 
 ## Are you working on anything at the moment?
 Yes! I'm working on a [repository of *all* the cool stuff I've found](https://github.com/xZodie/discoveries)!
-It'll mostly be glitches & cut content, but might have other cool stuff later on!
+
+It's **really** unfinished right now, but you can probably see the vision.
+
+## What programming languages do you know?
+I'm really good with Roblox's Lua fork, Luau.
+I'm *alright* with C++ & Python, but I mostly use them for small programs, nothing massive.
